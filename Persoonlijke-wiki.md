@@ -17,3 +17,5 @@ https://github.com/Tolga1999/ROCKET-PAGE/wiki/Analyse
 #### Je volgt binnen projecten de aangeboden fasering van de development-lifecycle.
 Met het groepje hebben we ons goed gehouden aan de Development lifecycle. Dit heeft ons geholpen een duidelijke structuur in ons project te brengen en problemen vroeg te kunnen tackelen. Onze implementatie is duidelijk te volgen in de wiki die wij hier over hebben geschreven.
 
+Bekijk de algemene wiki [hier](https://github.com/milanrolie/rocket_page/wiki)
+
