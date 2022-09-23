@@ -10,5 +10,4 @@ Ons ontwerp was eigenlijk redelijk makkelijk responsive te maken. De hele websit
 
 ### Team canvas
 De team canvas is te vinden in de algemene wiki.
-https://github.com/Tolga1999/ROCKET-PAGE/wiki/Analyse
-
+[Algemene wiki](https://github.com/Tolga1999/ROCKET-PAGE/wiki/Analyse)
