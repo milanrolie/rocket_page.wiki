@@ -35,3 +35,6 @@ De overview pagina heb ik vanuit huis gemaakt. Door geleidelijk mijn proces te d
 #### Je luistert naar wat een ander zegt en neemt dit serieus.
 Tijdens onze "vergaderingen" heeft iedereen goed naar elkaar geluisterd. Er zijn problemen aangekaart waar wij met ons groepje gelijk mee aan de slag zijn gegaan. Deze problemen waren op code vlak maar ook op persoonlijk vlak.
 
+#### Allesoverkoepelend kopje
+Ik heb dit project als erg leuk ervaren. Ik heb veel geleerd in code schrijven maar ook nieuwe dingen ontdekt in de digitale wereld. De samenwerking met het groepje was leuk en leerzaam. Ik kan met zekerheid zeggen dat wij iets hebben neergezet waar wij trots op kunnen zijn
+
